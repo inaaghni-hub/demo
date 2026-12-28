@@ -1,5 +1,8 @@
 name: Refresh Trail Race Navigator
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/trail-2027.yml', 'trail-2027/sync.py']
   schedule:
     - cron: '23 */6 * * *'
   workflow_dispatch:
