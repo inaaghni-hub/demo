@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:58:19+00:00",
+ "updated": "2026-12-30T06:51:59+00:00",
  "races": [
   [
    "Syalana Trail Run",
@@ -185,6 +185,27 @@
    ]
   ],
   [
+   "Djakal Cross Country",
+   "Magetan, Jawa Timur",
+   "Jawa Timur",
+   1,
+   23.0,
+   "CLOSED",
+   [
+    [
+     7.0,
+     400.0,
+     3.5,
+     150000.0,
+     3.95,
+     0,
+     null,
+     11,
+     ""
+    ]
+   ]
+  ],
+  [
    "Saujana Nagari Trail Run",
    "Simarosok, Kab. Agam, Sumatera Barat",
    "Sumatera Barat",
@@ -212,6 +233,27 @@
      0,
      null,
      17.35,
+     ""
+    ]
+   ]
+  ],
+  [
+   "Raw and Run",
+   "Cirebon, Jawa Barat",
+   "Jawa Barat",
+   1,
+   30.0,
+   "OPEN REGISTRATION",
+   [
+    [
+     5.0,
+     140.0,
+     2.0,
+     199000.0,
+     null,
+     0,
+     null,
+     6.4,
      ""
     ]
    ]
@@ -341,7 +383,7 @@
    "Yogyakarta",
    2,
    5.0,
-   "OPEN REGISTRATION",
+   "CLOSED",
    [
     [
      7.0,
@@ -434,6 +476,27 @@
    ]
   ],
   [
+   "Ambalat Trail Run Vol. 2",
+   "Balikpapan, Kalimantan Timur",
+   "Kalimantan Timur",
+   2,
+   7.0,
+   "OPEN REGISTRATION",
+   [
+    [
+     8.0,
+     150.0,
+     2.0,
+     120000.0,
+     null,
+     0,
+     null,
+     9.5,
+     ""
+    ]
+   ]
+  ],
+  [
    "Sentul Ultra Lebarun",
    "Sentul, Kab. Bogor, Jawa Barat",
    "Jawa Barat",
@@ -503,7 +566,7 @@
    "Jawa Barat",
    3,
    27.0,
-   "NOT OPEN YET",
+   "OPENING SOON",
    [
     [
      8.0,
@@ -541,7 +604,7 @@
     [
      50.0,
      1500.0,
-     null,
+     15.0,
      null,
      null,
      2,
@@ -643,24 +706,24 @@
    "Kalimantan Selatan",
    4,
    4.0,
-   "OPENING SOON - 28 Dec '26",
+   "OPEN REGISTRATION",
    [
     [
      3.0,
-     50.0,
+     43.0,
      2.0,
-     null,
+     550000.0,
      8,
      0,
      null,
-     3.5,
+     3.43,
      "Trail Walk"
     ],
     [
      10.0,
-     431.0,
+     441.0,
      4.0,
-     null,
+     650000.0,
      8,
      null,
      null,
@@ -669,9 +732,9 @@
     ],
     [
      20.0,
-     1190.0,
+     1224.0,
      6.5,
-     null,
+     750000.0,
      5,
      null,
      "20K",
@@ -680,13 +743,13 @@
     ],
     [
      35.0,
-     1889.0,
+     1873.0,
      10.5,
-     null,
+     950000.0,
      6.390748631,
      2,
      "50K",
-     53.89,
+     53.73,
      ""
     ]
    ]
@@ -859,7 +922,7 @@
    "Yogyakarta",
    4,
    9.0,
-   "NOT OPEN YET",
+   "OPENING SOON",
    [
     [
      8.0,
@@ -1226,7 +1289,7 @@
    "Bali",
    5,
    20.0,
-   "NOT OPEN YET",
+   "OPENING SOON",
    [
     [
      7.0,
@@ -1410,7 +1473,7 @@
    "Jawa Timur",
    5,
    30.0,
-   null,
+   "NOT OPEN YET",
    [
     [
      8.0,
@@ -1653,49 +1716,6 @@
    ]
   ],
   [
-   "Dempo Trail Run",
-   "Gunung Dempo, Pagar Alam, Sumatera Selatan",
-   "Sumatera Selatan",
-   6,
-   null,
-   null,
-   [
-    [
-     7.0,
-     null,
-     3.0,
-     null,
-     "-",
-     0,
-     null,
-     null,
-     ""
-    ],
-    [
-     14.0,
-     null,
-     5.0,
-     null,
-     "-",
-     0,
-     null,
-     null,
-     ""
-    ],
-    [
-     25.0,
-     2200.0,
-     10.0,
-     null,
-     "-",
-     2,
-     "20K",
-     47,
-     ""
-    ]
-   ]
-  ],
-  [
    "Dieng Caldera Race",
    "Tambi, Wonosobo, Jawa Tengah",
    "Jawa Tengah",
@@ -1766,7 +1786,7 @@
    "Bali",
    6,
    27.0,
-   null,
+   "NOT OPEN YET",
    [
     [
      7.0,
@@ -1928,7 +1948,7 @@
    "Jawa Barat",
    7,
    4.0,
-   null,
+   "NOT OPEN YET",
    [
     [
      30.0,
@@ -2041,6 +2061,60 @@
    ]
   ],
   [
+   "Gunung Kawi Ridge Run",
+   "Kabupaten Malang, Jawa Timur",
+   "Jawa Timur",
+   7,
+   18.0,
+   "EARLY BIRD",
+   [
+    [
+     2.5,
+     null,
+     null,
+     350000.0,
+     0,
+     0,
+     null,
+     null,
+     ""
+    ],
+    [
+     7.0,
+     345.0,
+     4.0,
+     500000.0,
+     5.914285714,
+     0,
+     null,
+     10.45,
+     ""
+    ],
+    [
+     15.0,
+     840.0,
+     6.0,
+     650000.0,
+     6.72,
+     0,
+     "20K",
+     23.4,
+     ""
+    ],
+    [
+     30.0,
+     2352.0,
+     12.0,
+     800000.0,
+     9.408,
+     2,
+     "50K",
+     53.52,
+     ""
+    ]
+   ]
+  ],
+  [
    "Jakarta Open Trail Run",
    "Gn. Gepang, Cianjur, Jawa Barat",
    "Jawa Barat",
@@ -2111,7 +2185,7 @@
    "Jawa Timur",
    7,
    25.0,
-   null,
+   "NOT OPEN YET",
    [
     [
      6.0,
@@ -2154,7 +2228,7 @@
    "Jawa Tengah",
    8,
    20.0,
-   null,
+   "NOT OPEN YET",
    [
     [
      8.0,
@@ -2500,47 +2574,58 @@
    "NOT OPEN YET",
    [
     [
-     5.0,
-     209.0,
-     2.0,
+     7.0,
      null,
-     5.0,
+     null,
+     null,
+     null,
      0,
      null,
-     7.09,
+     null,
      ""
     ],
     [
-     15.0,
-     1063.0,
-     4.0,
+     17.0,
+     1100.0,
      null,
-     7.0,
+     null,
+     null,
      1,
      "20K",
-     25.63,
+     28,
      ""
     ],
     [
-     30.5,
-     1895.0,
-     8.0,
+     35.0,
      null,
-     6.0,
-     2,
+     null,
+     null,
+     null,
+     1,
      "20K",
-     49.45,
+     null,
      ""
     ],
     [
-     48.1,
-     4306.0,
-     18.0,
+     35.0,
+     2000.0,
+     null,
+     null,
+     null,
+     2,
+     "50K",
+     55,
+     ""
+    ],
+    [
+     60.0,
+     4800.0,
+     null,
      null,
      "-",
      3,
-     "50K",
-     91.16,
+     "100K",
+     108,
      ""
     ]
    ]
@@ -2702,50 +2787,61 @@
    "Jawa Timur",
    9,
    5.0,
-   null,
+   "EARLY BIRD",
    [
     [
-     5.0,
-     216.0,
-     3.0,
+     2.5,
      null,
+     2.5,
+     200000.0,
      "-",
      0,
      null,
-     7.16,
+     null,
+     ""
+    ],
+    [
+     5.0,
+     250.0,
+     3.0,
+     500000.0,
+     "-",
+     0,
+     null,
+     7.5,
      ""
     ],
     [
      10.0,
-     426.0,
+     500.0,
      4.0,
-     null,
+     600000.0,
      4.0,
      0,
      null,
-     14.26,
+     15,
      ""
     ],
     [
      21.0,
-     946.0,
+     1100.0,
      7.0,
-     null,
+     700000.0,
      5.0,
      1,
      "20K",
-     30.46,
+     32,
      ""
     ],
     [
      42.0,
-     1893.0,
+     2200.0,
      10.0,
-     null,
+     800000.0,
      5.0,
      2,
      "50K",
-     60.93,
+     64,
      ""
     ]
    ]
@@ -3799,7 +3895,7 @@
    "Jawa Timur",
    11,
    5.0,
-   null,
+   "RESCHEDULED FROM 2026",
    [
     [
      8.0,
